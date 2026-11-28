@@ -1,0 +1,10 @@
+{"id": "t01", "ticket": "Great support, very helpful", "label": "positive"}
+{"id": "t02", "ticket": "The app is broken and slow", "label": "negative"}
+{"id": "t03", "ticket": "Thanks, ticket received", "label": "neutral"}
+{"id": "t04", "ticket": "Not bad at all, delivery was fast", "label": "positive"}
+{"id": "t05", "ticket": "I want a refund, rude agent", "label": "negative"}
+{"id": "t06", "ticket": "Love the new release", "label": "positive"}
+{"id": "t07", "ticket": "It was not bad", "label": "positive"}
+{"id": "t08", "ticket": "Please update my address", "label": "neutral"}
+{"id": "t09", "ticket": "Crash on every launch", "label": "negative"}
+{"id": "t10", "ticket": "Never bad, always helpful", "label": "positive"}
